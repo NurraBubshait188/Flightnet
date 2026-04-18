@@ -1,0 +1,38 @@
+step-by-step guide on how to use the server program:
+1-Run the Server Program: Open a command prompt or terminal and navigate to the directory where the server file is saved. Run the server program by executing the following command: python server.py
+2-The server will start running and display the message ">>>>>> The server is start <<<<<<".
+3-Enter the Airport Code: When prompted by the server, enter the airport code for which you want to fetch flight information. For example, you can enter "BAH" for Bahrain International Airport.
+4-Connect to the Server: Open another command prompt or terminal to simulate a client connection. Write a client program to connect to the server. The server listens to the IP address "127.0.0.1" (localhost) and port number 4011. 
+5-Send Commands to the Server: Once connected to the server, you can send commands to retrieve flight information. The server supports the following options:
+>>>> Enter "1" to retrieve information about arrived flights.
+>>>> Enter "2" to retrieve information about delayed flights.
+>>>> Enter "3" to retrieve information about all flights coming from a specific city. You will be prompted to enter the city name.
+>>>> Enter "4" to retrieve detailed information about a particular flight. You will be prompted to enter the flight number.
+>>>> Enter "5" to disconnect from the server.
+6-Receive Flight Information: After sending a command, the server will process it and send back the corresponding flight information. The information will be displayed in the or returned by the client program.
+7-Repeat Steps 7-8: You can repeat steps 7 and 8 to send multiple commands to the server and retrieve different flight information.
+8-Stop the Server: To stop the server, go to the terminal where the server program is running and press Ctrl + C. The server will terminate, and the program will stop execution.
+
+-------------------------------------------------------------------------------
+
+step-by-step guide on how to use the client program:
+1-Ensure that the server is running and accessible. To run theclient, please refer to the instructions provided in the server section to understand the steps required for its execution.
+2-Run the client program. You can execute the client code using a Python interpreter or an integrated development environment (IDE) that supports Python.
+3-The client GUI window will appear, titled "Flight information."
+4-Enter your name in the text input field labeled "Enter your name." This helps personalize the interaction.
+5-Select an option from the dropdown menu labeled "Select an option." The available options are:
+>>>> Arrived Flights: This option corresponds to retrieving information about flights that have arrived. When selected, the client sends the number "1" to the server.
+>>>> Delayed flights: This option is likely used to request information about delayed flights. When selected, the client sends the number "2" to the server.
+>>>> All flights coming from a specific city: This option allows the user to specify a particular city and retrieve information about all flights arriving from that city. When selected, the client sends the number "3" to the server, and a new GUI window prompts the user to enter the city name [example: HND].
+>>>> Details of a particular flight: This option enables the user to request specific details about a particular flight. When selected, the client sends the number "4" to the server, and a new GUI window prompts the user to enter the flight number [example EK313]. 
+
+(After selecting an option, click the "OK" button.)
+Exit button : This option is used to exit the program. the client sends the number "5" to the server, and the program terminates.
+
+6-Depending on the selected option, the client will perform different actions:
+--->For "Arrived Flights" and "Delayed flights" options, the client will retrieve the respective flight information and display it in a scrolled popup window.
+--->For "All flights coming from a specific city" option, an additional GUI window will appear, prompting you to enter the name of the city from where you want to see the flights. After entering the city name, click the "Done" button. The client will send the entered city name to the server, retrieve the corresponding flight information, and display it in a scrolled popup window.
+--->For "Details of a particular flight" option, another GUI window will appear, asking you to enter the flight number you want to retrieve details for. Enter the flight number and click the "Done" button. The client will send the entered flight number to the server, fetch the details, and display them in a scrolled popup window.
+7-If you select the "Exit" button, the client will send a signal to the server to terminate the connection, and the program will exit.
+8-Repeat steps 4 to 7 to select different options and retrieve additional flight information.
+10-To exit the client program, select the "Exit" option from the dropdown menu.
